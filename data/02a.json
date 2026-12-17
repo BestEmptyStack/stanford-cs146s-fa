@@ -1,0 +1,422 @@
+{
+  "title": "مهندسی زمینه برای تغییر یک پروژهٔ ناآشنا",
+  "intro": "با ورود به یک پروژهٔ متن‌باز شروع کنید و افزودن نمودار روند هزینه را از پژوهش در کد تا انتخاب معماری، تنظیم طرح و سنجش خروجی پیش ببرید. در هر گام ببینید چه اطلاعاتی باید به تصمیم بعدی برسد.",
+  "assessment": "این جلسه برای کسی مفید است که نمونهٔ اولیه ساخته و حالا می‌خواهد در مخزنی بزرگ تغییر قابل بازبینی بدهد. دنبال کردن یک قابلیت واحد تفاوت پژوهش و پیشنهاد را روشن می‌کند. نمایش کلاسی و تجربهٔ شخصی مدرس مقایسهٔ کنترل‌شدهٔ مدل‌ها یا آستانهٔ قطعی فشرده‌سازی به دست نمی‌دهد. رونوشت فقط یک زمان آغاز دارد و گفت‌وگوی پراکندهٔ پس از درس برای نسبت دادن ادعا کافی نیست. املای RePPIT از اسلاید گرفته شده است.",
+  "sources": [],
+  "topics": [
+    {
+      "title": "ورود به یک پروژهٔ متن‌باز",
+      "pages": [
+        2
+      ],
+      "time": "01:22",
+      "body": "فرق مهم کار روی مخزن واقعی با تمرین شخصی، وجود کسی است که مسئول نگهداری تغییر خواهد بود. برای اولین مشارکت، مسیر گزارش مسئله، قرارداد ارسال تغییر و روش بازتولید وضعیت کنونی را پیدا کنید. اگر نگه‌دارنده زمان محدودی دارد، گزارشی بدهید که در همان نگاه اول رفتار فعلی، رفتار مورد انتظار و راه سنجش تفاوت را نشان دهد. معرفی رسمی به یک پروژه مجوز ادغام خودکار تغییر نمی‌دهد.",
+      "example": "برای دو مخزن، از یک ورودی سه‌ردیفی استفاده کنید. در اولی، خط خالی به خطا می‌انجامد و در دومی نادیده گرفته می‌شود. پیش از پیشنهاد اصلاح مشترک، رفتار مستند هر مخزن را جدا ثبت کنید.",
+      "flow": [
+        "انتخاب مخزن",
+        "بازتولید رفتار",
+        "گفت‌وگو با نگه‌دارنده"
+      ],
+      "term": [
+        "نگه‌دارندهٔ پروژه",
+        "Maintainer",
+        "فردی با مسئولیت بررسی و نگهداری تغییرها و هماهنگ کردن مشارکت‌ها با نیازهای پروژه."
+      ],
+      "pairs": [
+        [
+          "After the enrollment update, the class distinguishes guest speakers, providers of computing credits and open-source partners. A short optional Factory workshop follows Thursday’s regular session to help participants get started with the platform.",
+          "پس از خبرهای ثبت‌نام، کلاس میان سخنرانان مهمان، فراهم‌کنندگان اعتبار پردازشی و همکاران متن‌باز فرق می‌گذارد. برای آشنایی شرکت‌کنندگان با پلتفرم Factory، یک کارگاه کوتاه اختیاری پس از جلسهٔ معمول پنجشنبه برگزار می‌شود."
+        ],
+        [
+          "Students rank projects and give the organizers ways to reach them. The matching process aims to cover all partners while respecting preferences. A midterm change gives each participant experience with at least two codebases.",
+          "دانشجویان پروژه‌ها را اولویت‌بندی می‌کنند و راه‌های ارتباطی خود را به برگزارکنندگان می‌دهند. هدف تخصیص، پوشش همهٔ همکاران با رعایت ترجیح‌هاست. جابه‌جایی در میانهٔ ترم برای هر شرکت‌کننده تجربهٔ کار با دست‌کم دو پایگاه کد فراهم می‌کند."
+        ],
+        [
+          "The discussion mentions a target of at least four contributions. Partner projects span model training, observability, browser automation, notebooks, agent orchestration, web applications and vector databases. Learning the conventions of each project is part of the exercise.",
+          "در بحث به هدف دست‌کم چهار مشارکت اشاره می‌شود. پروژه‌های همکار آموزش مدل، مشاهده‌پذیری، خودکارسازی مرورگر، دفترهای محاسباتی، هماهنگی عامل‌ها، برنامه‌های وب و پایگاه‌های برداری را در بر می‌گیرند. یادگیری قراردادهای هر پروژه بخشی از تمرین است."
+        ],
+        [
+          "What help will contributors receive, and where should they ask? Each partner provides a maintainer contact for questions and review. Some also offer office hours or visits, with communication details shared after matching.",
+          "مشارکت‌کنندگان چه کمکی می‌گیرند و پرسششان را کجا مطرح کنند؟ هر همکار برای پرسش و بازبینی، یک نگه‌دارنده را به عنوان رابط معرفی می‌کند. بعضی هم جلسهٔ رفع اشکال یا دیدار حضوری دارند. جزئیات ارتباط پس از تخصیص اعلام می‌شود."
+        ]
+      ],
+      "question": "پیش از فرستادن اولین تغییر در دو پروژه، چه اطلاعاتی مشترک و چه چیزهایی مختص هر پروژه‌اند؟",
+      "follow": "اگر نگه‌دارنده فقط برای یک پرسش وقت داشته باشد چه می‌پرسید؟",
+      "answer": "ورودی حداقلی، خروجی فعلی و انتظارم را در هر دو ثبت می‌کنم. قرارداد سازگاری و آزمون پذیرش را از هر مخزن جدا می‌خوانم. سؤال را روی انتخابی می‌گذارم که مستندات حل نمی‌کنند و هزینهٔ بازگشت از آن بالاست، مثلاً سازگاری با ورودی قدیمی.",
+      "criterion": "پاسخ یک فرض مشکوک را با شاهد به پرسش تصمیم‌ساز تبدیل کند و بررسی‌های عادی را به نگه‌دارنده نسپارد.",
+      "line": 5
+    },
+    {
+      "title": "از نمونهٔ اولیه به تغییر قابل تحویل",
+      "pages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "body": "وقتی عامل باید در مخزنی ناآشنا تغییری بدهد، دامنهٔ بررسی را رفتار محصول تعیین می‌کند. در نمونهٔ مدیریت هزینه شبیه Mint، نمودار کلی از قبل وجود دارد. نیاز تازه، دیدن روند هزینهٔ هر دسته در طول زمان است. اگر منظور از دسته، دورهٔ زمانی، ماه بدون تراکنش و شکل خروجی معلوم نباشد، دو پیاده‌سازی ظاهراً درست می‌توانند نتیجه‌های متفاوت بدهند. چارچوب RePPIT این تصمیم‌ها را از تولید کد جدا و قابل بررسی می‌کند.",
+      "example": "دو خرید غذا به مبلغ ۸ و ۱۲ و یک خرید کتاب به مبلغ ۷ در ماه اول داریم. مجموع ۲۷ درست است، ولی برای روند دسته‌ای باید دو مقدار ۲۰ و ۷ دیده شوند.",
+      "flow": [
+        "فهم کد موجود",
+        "تعیین رفتار تازه",
+        "تدوین معیار پذیرش"
+      ],
+      "term": [
+        "توسعه بر پایهٔ مشخصات",
+        "Spec-driven development",
+        "روشی که در آن توصیف قابل بازبینیِ رفتار و محدودیت‌ها مبنای انتخاب راه‌حل و سنجش پیاده‌سازی است."
+      ],
+      "pairs": [
+        [
+          "A large repository can contain millions of lines. Even a generous context window makes it important to choose which information will guide a change. The session connects that selection problem to onboarding in unfamiliar projects.",
+          "یک مخزن بزرگ ممکن است میلیون‌ها سطر داشته باشد. حتی با پنجرهٔ زمینهٔ بزرگ هم باید اطلاعاتی را انتخاب کرد که تغییر را هدایت می‌کنند. جلسه این مسئلهٔ انتخاب را به ورود به پروژه‌های ناآشنا پیوند می‌دهد."
+        ],
+        [
+          "The discussion recalls how Andrej Karpathy popularized vibe coding. An improvised prompt may produce a useful prototype, while extending a working product also requires preserving behavior that existing users already depend on.",
+          "بحث به رواج اصطلاح وایب‌کدینگ به دست آندری کارپاتی برمی‌گردد. یک درخواست بداهه ممکن است نمونهٔ اولیهٔ مفیدی بسازد. گسترش محصولی فعال مستلزم حفظ رفتاری هم هست که کاربران کنونی به آن تکیه دارند."
+        ],
+        [
+          "RePPIT separates research, proposing alternatives, planning a choice, implementation and testing. The order can accommodate test-driven development. Writing a test first is one way to make an ambiguous expectation concrete.",
+          "چارچوب RePPIT پژوهش، پیشنهاد گزینه‌ها، برنامه‌ریزی برای گزینهٔ منتخب، پیاده‌سازی و آزمون را تفکیک می‌کند. ترتیب مرحله‌ها با توسعهٔ آزمون‌محور سازگار است. نوشتن آزمون در ابتدا راهی برای روشن کردن انتظاری مبهم است."
+        ],
+        [
+          "The classroom expense tracker accepts CSV files and shows budgets, anomalies and transaction details using invented data. It has no live card connection. The proposed extension displays how spending changes over time within each category.",
+          "برنامهٔ ثبت هزینه در کلاس، فایل CSV می‌پذیرد و با دادهٔ ساختگی بودجه، ناهنجاری‌ها و جزئیات تراکنش را نشان می‌دهد. اتصال زنده به کارت ندارد. توسعهٔ پیشنهادی روند زمانی هزینه را در هر دسته نمایش می‌دهد."
+        ]
+      ],
+      "question": "چطور به تیم ثابت می‌کنید نمودار کل هزینه برای خواستهٔ جدید کافی نیست؟",
+      "follow": "اگر جمع کل دو ماه دقیقاً یکسان بماند چه داده‌ای برای آزمون بهتر است؟",
+      "answer": "دو ماه با ترکیب متفاوت انتخاب می‌کنم. در ماه اول غذا ۲۰ و کتاب ۷ و در دوم غذا ۷ و کتاب ۲۰ است. نمودار کل در هر دو ماه ۲۷ نشان می‌دهد، ولی آزمون باید کاهش ۱۳ واحدی غذا و افزایش ۱۳ واحدی کتاب را جدا بسنجد.",
+      "criterion": "آزمون باید دو خروجی با جمع برابر و روند مخالف را از یکدیگر تفکیک کند و نام دسته را به مقدار درست وصل کند.",
+      "line": 49,
+      "code": "month,category,amount\n2026-01,food,8\n2026-01,food,12\n2026-01,books,7\n2026-02,books,20\n2026-02,food,7"
+    },
+    {
+      "title": "پژوهش دربارهٔ وضع موجود",
+      "pages": [
+        9,
+        11,
+        12
+      ],
+      "body": "در گام پژوهش، مسیر داده را از ورود تا نمایش دنبال کنید و برای هر ادعا شاهدی از نسخهٔ فعلی کد بیاورید. پیشنهاد تغییر زودهنگام می‌تواند توجه عامل را به فایل‌هایی محدود کند که راه‌حل نخست را تأیید می‌کنند. سند پژوهش باید هم برای شروع نشست بعدی کافی باشد و هم به بازبین انسانی کمک کند محدودهٔ اثر تغییر را بفهمد. پیش از استفاده از مستندات یک وابستگی، نسخهٔ ثبت‌شده در پروژه را بررسی کنید.",
+      "example": "اگر در فایل نمونه پنج ردیف هست و نمودار چهار مورد نشان می‌دهد، شمار رکوردها را پس از خواندن، پالایش و نمایش ثبت کنید. دنبالهٔ ۵، ۴، ۴ محل حذف را به پالایش محدود می‌کند.",
+      "flow": [
+        "ورودی داده",
+        "قراردادهای موجود",
+        "سند همراه شواهد"
+      ],
+      "term": [
+        "قرارداد رفتاری",
+        "Behavioral contract",
+        "رابطهٔ قابل آزمون ورودی و خروجی و اثرهای مجاز یک جزء در شرایط مشخص."
+      ],
+      "pairs": [
+        [
+          "The research skill limits the agent to describing current behavior. It can split the investigation into areas, inspect relevant files and assemble a structured report with references that another reader can check.",
+          "مهارت پژوهش عامل را به توصیف رفتار فعلی محدود می‌کند. می‌تواند بررسی را به چند حوزه تقسیم کند، فایل‌های مرتبط را بخواند و گزارشی ساختاریافته با ارجاع‌های قابل بررسی برای خوانندهٔ بعدی فراهم کند."
+        ],
+        [
+          "How was this procedure refined? The example grew through repeated use, comments from teammates and corrections after regressions. That experience provides practical feedback, although it lacks the controls of a formal comparison between variants.",
+          "این روال چگونه بهبود یافت؟ نمونه با استفادهٔ مکرر، نظر هم‌تیمی‌ها و اصلاح پس از پسرفت شکل گرفت. این تجربه بازخورد عملی می‌دهد، هرچند کنترل‌های یک مقایسهٔ رسمی بین نسخه‌ها را ندارد."
+        ],
+        [
+          "External documentation can help when a library version matters. Context7 is one optional source mentioned in class. Teams can distribute their own research skills through a versioned repository or a plugin shared across projects.",
+          "وقتی نسخهٔ کتابخانه اهمیت دارد، مستندات بیرونی می‌توانند کمک کنند. Context7 یکی از منابع اختیاری مطرح‌شده در کلاس است. تیم‌ها می‌توانند مهارت‌های پژوهشی خود را از طریق مخزنی با کنترل نسخه یا افزونه‌ای مشترک میان پروژه‌ها توزیع کنند."
+        ],
+        [
+          "The report serves both the agent and its reviewer. A useful mental model might identify the frontend, backend and data structures well enough to locate a disputed claim without memorizing every infrastructure setting.",
+          "گزارش هم به عامل و هم به بازبین کمک می‌کند. یک تصویر ذهنی مفید می‌تواند رابط کاربری، بخش سرور و ساختارهای داده را در حدی روشن کند که بدون حفظ همهٔ تنظیمات زیرساخت، محل ادعای مورد اختلاف را پیدا کنیم."
+        ]
+      ],
+      "question": "از کجا می‌فهمید یک سند پژوهش کوتاه اطلاعات مهم را حذف کرده است؟",
+      "follow": "در صورت اختلاف دو نسخهٔ مستندات یک کتابخانه، مرجع را چگونه انتخاب می‌کنید؟",
+      "answer": "چند سؤال مؤثر بر طراحی تعریف می‌کنم و از بازبین می‌خواهم فقط با سند، مسیر داده و شاهد هر پاسخ را پیدا کند. برای وابستگی، نسخهٔ نصب‌شده و رفتار قابل بازتولید مبناست. مستندات همان نسخه را بررسی و اختلاف حل‌نشده را ثبت می‌کنم.",
+      "criterion": "باید نشان داد کدام تصمیم به کدام شاهد نیاز دارد و چه آزمونی اختلاف منابع را آشکار می‌کند.",
+      "line": 87
+    },
+    {
+      "title": "دو پیشنهاد واقعاً متفاوت",
+      "pages": [
+        9,
+        11,
+        12
+      ],
+      "body": "پیشنهادها زمانی ارزش مقایسه دارند که روی تصمیمی مهم اختلاف داشته باشند. در مثال جلسه یک راه، افزودن دادهٔ چندسری به پاسخ سرور هنگام بارگذاری است. راه دیگر از تراکنش‌های موجود در مرورگر استفاده می‌کند. برای انتخاب باید معلوم باشد آیا دادهٔ کامل در مرورگر هست، مصرف حافظه چقدر است و آیا مصرف‌کنندگان دیگر هم نتیجه را لازم دارند. انتخاب مسیر سبک‌تر برای نمایش زنده به‌تنهایی دلیل کافی برای معماری نسخهٔ عملیاتی نیست.",
+      "example": "اگر مرورگر فقط ۵۰ مورد از ۵۰۰ تراکنش را دریافت کند، جمع آن ۵۰ مورد پاسخ معتبر برای کل ماه نیست. با ورودی یک‌واحدی، خطای ۴۵۰ واحدی را می‌توان مستقیم دید.",
+      "flow": [
+        "دو محل محاسبه",
+        "بررسی کامل بودن داده",
+        "انتخاب مستدل"
+      ],
+      "term": [
+        "بده‌بستان طراحی",
+        "Design trade-off",
+        "سنجش مزایای یک انتخاب در برابر هزینه و محدودیتی که در مقایسه با گزینه‌ای دیگر ایجاد می‌کند."
+      ],
+      "pairs": [
+        [
+          "Starting from the research report, the agent proposes distinct ways to build the feature. Each proposal should expose the main change, expected benefits, costs, validation strategy and questions that remain open.",
+          "عامل با تکیه بر گزارش پژوهش راه‌های متفاوت ساخت قابلیت را پیشنهاد می‌دهد. هر پیشنهاد باید تغییر اصلی، مزیت‌های مورد انتظار، هزینه‌ها، شیوهٔ اعتبارسنجی و پرسش‌های باز را روشن کند."
+        ],
+        [
+          "Server aggregation could extend the upload response with several series. Client aggregation could reuse transactions already available in the browser. The live demonstration favors the client because it keeps the change local to the frontend.",
+          "تجمیع در سرور می‌تواند چند سری داده به پاسخ بارگذاری بیفزاید. تجمیع در سمت کاربر می‌تواند از تراکنش‌های حاضر در مرورگر استفاده کند. در نمایش زنده راه دوم انتخاب می‌شود چون تغییر را به رابط کاربری محدود می‌کند."
+        ],
+        [
+          "Should existing Markdown documents replace research? Well-maintained documentation can seed it. Sample a few claims against the current code first. Stale descriptions can bias every later proposal and may be better rebuilt.",
+          "آیا اسناد مارک‌داون موجود می‌توانند جای پژوهش را بگیرند؟ مستندات به‌روز نقطهٔ شروع خوبی هستند. نخست چند ادعا را با کد فعلی بسنجید. توصیف کهنه می‌تواند همهٔ پیشنهادهای بعدی را منحرف کند و شاید بازسازی‌اش بهتر باشد."
+        ],
+        [
+          "Two options are a practical starting point. Additional options help when they explore genuinely different approaches. A reviewer who knows the product can assess architectural consequences and decide which uncertainties deserve another investigation.",
+          "دو گزینه نقطهٔ شروعی عملی است. گزینه‌های بیشتر وقتی کمک می‌کنند که رویکردهای واقعاً متفاوتی را بررسی کنند. بازبینی که محصول را می‌شناسد می‌تواند پیامدهای معماری را بسنجد و دربارهٔ ابهام‌هایی که پژوهش بیشتر می‌خواهند تصمیم بگیرد."
+        ]
+      ],
+      "question": "چگونه بین تجمیع هزینه در مرورگر و سرور تصمیم می‌گیرید؟",
+      "follow": "اگر محصول هم‌زمان گزارش یکسانی برای دو کارخواه دیگر بخواهد، تصمیم چطور عوض می‌شود؟",
+      "answer": "کامل بودن داده، حجم انتقال و زمان پاسخ را می‌سنجم. با دادهٔ کامل و کوچک، مرورگر ساده است. با چند کارخواه، استفاده از یک قرارداد و محاسبهٔ مشترک سمت سرور خطر اختلاف قواعد گرد کردن یا گروه‌بندی را کم می‌کند. هزینهٔ نگهداری رابط را هم حساب می‌کنم.",
+      "criterion": "پاسخ با تغییر فرض جهت تصمیم را توضیح دهد و پیش از بهینه‌سازی نشان دهد دادهٔ لازم واقعاً موجود است.",
+      "line": 125
+    },
+    {
+      "title": "طرحی که بتوان بازبینی کرد",
+      "pages": [
+        9,
+        11,
+        12,
+        14
+      ],
+      "body": "پس از انتخاب پیشنهاد، طرح باید خواننده را به مرز دقیق تغییر برساند. رفتار قابل مشاهده، هدف‌های کارایی، مدل داده، جای فایل‌ها، آزمون و روش بازگشت را جدا بنویسید. اشاره به شمارهٔ سطر برای مرور سریع مفید است اما با تغییر کد جابه‌جا می‌شود. نام جزء و نسخهٔ مرجع را کنارش نگه دارید. مشخص کردن آنچه عمداً به آینده موکول شده، جلوی گسترش تدریجی دامنه را می‌گیرد و مبنای رد تغییر اضافی در بازبینی است.",
+      "example": "در طرح نمودار، نمایش دو سری داده هدف است و تغییر قرارداد بارگذاری ممنوع. اگر عامل برای ارتقای ظاهر، یکی از پنج فیلد پاسخ را حذف کند، آزمون سازگاری باید همان تغییر را رد کند.",
+      "flow": [
+        "پیشنهاد منتخب",
+        "مرز و محدودیت",
+        "آزمون و بازگشت"
+      ],
+      "term": [
+        "خارج از دامنه",
+        "Out of scope",
+        "خواسته یا تغییری که آگاهانه از تحویل فعلی کنار گذاشته می‌شود و رسیدگی به آن تصمیم جداگانه می‌خواهد."
+      ],
+      "pairs": [
+        [
+          "Many coding assistants already include a planning mode. A project-specific template remains useful when several reviewers need predictable sections and comparable evidence. The template can evolve as the team learns which details matter.",
+          "بسیاری از دستیارهای کدنویسی حالت برنامه‌ریزی دارند. وقتی چند بازبین به بخش‌های قابل پیش‌بینی و شواهد قابل مقایسه نیاز دارند، الگوی مختص پروژه همچنان مفید است. الگو می‌تواند با شناخت جزئیات مهم برای تیم تغییر کند."
+        ],
+        [
+          "Translate the selected proposal into functional and nonfunctional requirements. Make design decisions visible through service boundaries, data models and a short account of the files expected to change, with source locations where useful.",
+          "پیشنهاد منتخب را به نیازهای کارکردی و غیرکارکردی تبدیل کنید. با مشخص کردن مرز سرویس‌ها، مدل داده و شرح کوتاه فایل‌هایی که احتمالاً تغییر می‌کنند، تصمیم‌های طراحی را آشکار کنید. هر جا مفید است محل کد را هم بیاورید."
+        ],
+        [
+          "A plan can specify tests, observability, security considerations and rollout. Naming future work explicitly gives the reviewer a way to challenge an attractive addition that would divert effort from the accepted scope.",
+          "طرح می‌تواند آزمون‌ها، مشاهده‌پذیری، ملاحظات امنیتی و شیوهٔ عرضه را مشخص کند. ثبت صریح کارهای آینده به بازبین امکان می‌دهد افزوده‌ای جذاب را که نیرو را از دامنهٔ پذیرفته‌شده منحرف می‌کند به چالش بکشد."
+        ],
+        [
+          "How closely should someone verify the initial research? The instructor reports relying more on agents for compression over time. A team can still check consequential assumptions early and test the resulting behavior during implementation.",
+          "پژوهش اولیه را با چه دقتی باید سنجید؟ مدرس می‌گوید به‌مرور برای فشرده کردن اطلاعات بیشتر به عامل‌ها اعتماد کرده است. تیم همچنان می‌تواند فرض‌های سرنوشت‌ساز را زود بررسی کند و رفتار حاصل را هنگام پیاده‌سازی بیازماید."
+        ]
+      ],
+      "question": "برای یک تغییر محدود رابط کاربری، چه بخش‌هایی از طرح را حتماً پیش از کدنویسی بازبینی می‌کنید؟",
+      "follow": "اگر یک فرض دربارهٔ پاسخ سرور اثبات نشده باشد چه؟",
+      "answer": "مسیر داده، رفتار پذیرش، اثر بر مصرف‌کنندگان دیگر و مرز تغییر را بررسی می‌کنم. اگر طرح به وجود همهٔ تراکنش‌ها وابسته است، با یک نمونهٔ چندصفحه‌ای و قرارداد سرویس آن را پیش از اجرا می‌سنجم. در صورت رد فرض، به مقایسهٔ گزینه‌ها برمی‌گردم.",
+      "criterion": "باید یک فرض مسدودکننده، آزمایش تعیین‌کننده و تصمیم بعد از رد آن در پاسخ باشد.",
+      "line": 163
+    },
+    {
+      "title": "آزمون رفتار و بازبینی تغییر",
+      "pages": [
+        9,
+        11,
+        12
+      ],
+      "body": "در یک تغییر نمودار، دیدن خط‌های رنگی روی صفحه فقط بخشی از شواهد است. در آزمون واحد، جمع دسته‌ها و ترتیب زمانی را بررسی کنید. در آزمون یکپارچگی، عبور داده از پردازش فایل تا جزء نمایش را بیازمایید. در آزمون سریع مرورگر، قابل استفاده بودن مسیر اصلی را ببینید. بازبینی تغییرات هم مصرف حافظه، خوانایی، انطباق با معماری و موارد مرزی را می‌سنجد. هر یافته باید شاهد و درجهٔ اهمیت داشته باشد.",
+      "example": "در دادهٔ ساختگی دو ردیف هم‌مبلغ برای دو ماه دارید. اگر پیاده‌سازی به‌اشتباه یکی را تکراری بداند، ممکن است نمودار همچنان دیده شود. آزمون تعداد ماه‌ها و مقدار مستقل هر ماه خطا را آشکار می‌کند.",
+      "flow": [
+        "جمع مورد انتظار",
+        "بارگذاری در مرورگر",
+        "بازبینی تغییرات"
+      ],
+      "term": [
+        "آزمون سریع سلامت",
+        "Smoke test",
+        "بررسی کوتاه مسیرهای اصلی برای یافتن اختلال‌های آشکار پیش از آزمون گسترده‌تر."
+      ],
+      "pairs": [
+        [
+          "With a detailed plan available, the implementation prompt can be brief. Unit, integration and smoke tests provide different kinds of evidence that the resulting feature satisfies the agreed requirements.",
+          "با طرحی دقیق، درخواست پیاده‌سازی می‌تواند کوتاه باشد. آزمون واحد، یکپارچگی و سلامت، شواهد متفاوتی دربارهٔ برآورده شدن نیازهای توافق‌شده توسط قابلیت تازه فراهم می‌کنند."
+        ],
+        [
+          "During the demonstration, Cursor opens a browser and tries a CSV upload with synthetic data during implementation. A browser integration such as Playwright MCP can supply a similar capability to an assistant that lacks one.",
+          "در نمایش جلسه، Cursor در حین پیاده‌سازی مرورگری باز می‌کند و بارگذاری یک CSV با دادهٔ ساختگی را می‌آزماید. اتصالی مانند Playwright MCP می‌تواند قابلیت مشابهی را در اختیار دستیاری بگذارد که چنین امکانی ندارد."
+        ],
+        [
+          "A visible chart can satisfy a basic interaction check. A reviewer still needs to examine performance, clarity and the handling of unusual inputs. Comparing displayed values with independently calculated totals strengthens the behavioral evidence.",
+          "نموداری که دیده می‌شود می‌تواند از یک بررسی ابتدایی تعامل بگذرد. بازبین همچنان باید کارایی، وضوح و مدیریت ورودی‌های نامعمول را بررسی کند. مقایسهٔ مقدارهای نمایش‌یافته با جمع‌های مستقل، شواهد رفتاری را قوی‌تر می‌کند."
+        ],
+        [
+          "One review skill groups findings by urgency. A larger workflow might assign separate reviewers to security, performance and consistency, then combine their findings into one report that distinguishes blockers from optional improvements.",
+          "یک مهارت بازبینی یافته‌ها را بر اساس فوریت دسته‌بندی می‌کند. در فرایندی بزرگ‌تر می‌توان برای امنیت، کارایی و یکدستی بازبین‌های جدا گذاشت و یافته‌های آن‌ها را در گزارشی گرد آورد که موانع تحویل را از بهبودهای اختیاری جدا می‌کند."
+        ]
+      ],
+      "question": "عامل تصویری از نمودار آماده داده است. برای تأیید تحویل چه شواهد دیگری می‌خواهید؟",
+      "follow": "اگر پیاده‌سازی و آزمون هر دو از یک تابع محاسبه استفاده کرده باشند چه؟",
+      "answer": "آزمون بارگذاری، شمار دسته‌ها و مقدارهای مرزی را می‌خواهم و تغییر را از نظر هزینهٔ پردازش مرور می‌کنم. اگر آزمون به تابع اصلی تکیه دارد، انتظار عددی را با محاسبهٔ دستی روی ورودی کوچک تعیین می‌کنم تا خطای مشترک پنهان نماند.",
+      "criterion": "پاسخ باید مکانیزم خطای مشترک در کد و آزمون و راه مستقل سنجش نتیجه را نشان دهد.",
+      "line": 193
+    },
+    {
+      "title": "از نو شروع کنیم یا خلاصه بسازیم؟",
+      "pages": [
+        13,
+        14
+      ],
+      "body": "بخش مهمی از مهندسی زمینه تصمیم دربارهٔ حذف است. پس از انتخاب پیشنهاد، باقی ماندن جزئیات گزینهٔ ردشده ممکن است روی پیاده‌سازی اثر بگذارد. برای انتقال کار، نتیجهٔ پژوهش، گزینهٔ پذیرفته‌شده، دلیل قیدهای مهم و آزمون باز را ثبت کنید. اگر تصمیم قابل بازسازی است، نشست تازه راهی برای کاهش ابهام است. وقتی هنوز باید اختلاف شواهد را بررسی کرد، خلاصه‌ای که منبع را نگه دارد مفیدتر است. اندازهٔ پنجره فقط یکی از نشانه‌های زمان این تصمیم است.",
+      "example": "از دو گزینهٔ الف و ب، ب را انتخاب کرده‌اید. در سه اجرای مستقل با سابقهٔ کامل، یکی از عامل‌ها به الف برمی‌گردد. آزمایش را با سند تحویل ب تکرار کنید و هم انحراف از تصمیم و هم خطای ناشی از حذف زمینه را بشمارید.",
+      "flow": [
+        "ثبت تصمیم",
+        "بازسازی زمینه",
+        "کنترل قیدها"
+      ],
+      "term": [
+        "پنجرهٔ زمینه",
+        "Context window",
+        "ظرفیت اطلاعاتی که مدل در یک فراخوانی در اختیار دارد. میزان استفادهٔ مؤثر به کار و محتوای ورودی وابسته است."
+      ],
+      "pairs": [
+        [
+          "Students ask when to write an artifact, clear a session or change models. A study discussed in class suggests compaction around 250,000 to 450,000 tokens in particular workloads. The recommendation depends on the model and traces studied.",
+          "دانشجویان می‌پرسند چه وقت سند بنویسند، نشست را پاک کنند یا مدل را عوض کنند. مطالعه‌ای که در کلاس به آن اشاره می‌شود برای بارهای کاری خاصی فشرده‌سازی در حدود ۲۵۰ تا ۴۵۰ هزار توکن را پیشنهاد می‌کند. توصیه به مدل و ردهای بررسی‌شده وابسته است."
+        ],
+        [
+          "After choosing a proposal, a fresh session can help prevent details from the rejected design leaking into implementation. Save the decision and supporting evidence first. The live example kept both proposals in context for convenience.",
+          "پس از انتخاب پیشنهاد، نشست تازه می‌تواند مانع ورود جزئیات طرح ردشده به پیاده‌سازی شود. نخست تصمیم و شواهد آن را ذخیره کنید. در نمایش زنده برای راحتی هر دو گزینه در زمینه باقی ماندند."
+        ],
+        [
+          "A strong model may offer the most value during research, proposal generation and planning. For tightly specified implementation or testing, try a lighter model against the same acceptance criteria and compare the total cost of corrections.",
+          "مدل قوی ممکن است بیشترین ارزش را در پژوهش، تولید پیشنهاد و برنامه‌ریزی داشته باشد. برای پیاده‌سازی یا آزمونی با مشخصات دقیق، مدلی سبک‌تر را با همان معیار پذیرش بیازمایید و هزینهٔ کل اصلاحات را مقایسه کنید."
+        ],
+        [
+          "The slide estimates the useful share of a context window at roughly one half to three quarters. Treat this as a working intuition. Carefully reviewed specifications and short written handoffs give the next task a reliable starting point.",
+          "اسلاید سهم مفید پنجرهٔ زمینه را حدود نصف تا سه‌چهارم برآورد می‌کند. این را شهودی برای شروع در نظر بگیرید. مشخصات دقیق بازبینی‌شده و تحویل‌های مکتوب کوتاه نقطهٔ شروع قابل اتکایی برای کار بعدی می‌سازند."
+        ]
+      ],
+      "question": "آیا با رسیدن به نصف پنجرهٔ زمینه به‌طور خودکار نشست را عوض می‌کنید؟",
+      "follow": "اگر هزینهٔ هر درخواست کم شود ولی اصلاح دستی بیشتر شود چه؟",
+      "answer": "نقاط انتقال طبیعی مانند انتخاب طرح و کیفیت تصمیم‌های بعدی را در اندازه‌های مختلف می‌سنجم. پیش از پاک‌سازی سند تحویل را با آزمون بازیابی قیدها کنترل می‌کنم. برای صرفه‌جویی واقعی، زمان بازبین و اصلاح دوباره را هم وارد هزینهٔ هر تحویل پذیرفته‌شده می‌کنم.",
+      "criterion": "برآورد اسلاید نباید به قاعدهٔ قطعی تبدیل شود. مقایسه باید هزینهٔ هر کار موفق و نرخ انحراف از طرح را بسنجد.",
+      "line": 221
+    },
+    {
+      "title": "چه مقدار برنامه‌ریزی کافی است؟",
+      "pages": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "body": "میزان برنامه‌ریزی را با هزینهٔ خطا، ناشناخته‌ها و تعداد وابستگی‌ها تنظیم کنید. تغییر یک عبارت شاید به یک درخواست و آزمون کوتاه محدود شود. برای مهاجرت بزرگ، کار را به چند مسئلهٔ مرتب تقسیم کنید تا هر عامل بداند از کجا شروع کند و چه چیزی را باید تحویل دهد. در پایان باید معلوم باشد مشخصات مرجع کجاست، کدام تصمیم تأیید شده و پس از تغییر محصول چه کسی متن مرجع را به‌روز می‌کند.",
+      "example": "سه مسئلهٔ وابسته شامل خواندن هر دو قالب، تولید قالب تازه و حذف قالب قدیم است. تا زمانی که همهٔ خواننده‌ها قالب تازه را نپذیرند، انجام موازی مسئلهٔ سوم خطر از دست رفتن سازگاری دارد.",
+      "flow": [
+        "تخمین ریسک",
+        "تقسیم کار وابسته",
+        "به‌روز کردن مشخصات"
+      ],
+      "term": [
+        "مشخصات مرجع",
+        "Source of truth",
+        "نسخهٔ مورد توافق تیم از رفتار مورد انتظار که با تصمیم‌های پذیرفته‌شده و تغییرهای تحویل‌شده به‌روز می‌شود."
+      ],
+      "pairs": [
+        [
+          "How much process does a task deserve? A text correction may take one prompt. A small feature spanning several files can warrant a plan, while unfamiliar components may justify research before planning.",
+          "یک کار به چه مقدار فرایند نیاز دارد؟ اصلاح یک عبارت شاید با یک درخواست انجام شود. قابلیتی کوچک در چند فایل می‌تواند به طرح نیاز داشته باشد و بخش‌های ناآشنا شاید پژوهش پیش از طراحی را توجیه کنند."
+        ],
+        [
+          "Large refactors and migrations can require several rounds of research and planning. Break them into dependent issues. Give each agent the assumptions, completion criteria and prior results needed for its piece of the change.",
+          "بازآرایی‌ها و مهاجرت‌های بزرگ ممکن است چند دور پژوهش و برنامه‌ریزی بخواهند. آن‌ها را به مسئله‌های وابسته تقسیم کنید. برای هر عامل فرض‌ها، معیار پایان و نتایج قبلی لازم برای سهمش از تغییر را فراهم کنید."
+        ],
+        [
+          "Superpowers organizes skills for brainstorming, planning, test-driven implementation and review, including parallel work. OpenSpec takes a lighter approach to describing proposed changes and merging accepted differences into the maintained specification.",
+          "Superpowers مهارت‌های ایده‌پردازی، برنامه‌ریزی، پیاده‌سازی آزمون‌محور و بازبینی را همراه با امکان کار موازی سامان می‌دهد. OpenSpec برای توصیف تغییر پیشنهادی و ادغام تفاوت‌های پذیرفته‌شده در مشخصات جاری رویکرد سبک‌تری دارد."
+        ],
+        [
+          "The closing slides raise a storage decision. Teams can keep specifications in a tracker such as Linear or version them with code in Git. Notes close to a component can preserve the reasoning behind local design choices.",
+          "اسلایدهای پایانی تصمیم دربارهٔ محل نگهداری را مطرح می‌کنند. تیم‌ها می‌توانند مشخصات را در سامانه‌ای مانند Linear نگه دارند یا همراه کد در Git نسخه‌بندی کنند. یادداشت نزدیک یک جزء می‌تواند دلیل انتخاب‌های طراحی محلی را حفظ کند."
+        ]
+      ],
+      "question": "برای مهاجرتی میان سه مخزن چطور میزان استقلال عامل‌ها را تعیین می‌کنید؟",
+      "follow": "اگر دو مخزن مشخصات متناقض دارند چه؟",
+      "answer": "وابستگی تولیدکننده و مصرف‌کننده را رسم می‌کنم و کارهای مستقل را پس از توافق بر نمونهٔ داده موازی می‌کنم. اختلاف را با مالک قرارداد و آزمون سازگاری حل می‌کنم، نسخهٔ مرجع را به هر دو پیوند می‌دهم و حذف پشتیبانی قدیمی را تا عبور هر سه مخزن به تأخیر می‌اندازم.",
+      "criterion": "باید ترتیب تحویل، معیار مجاز بودن اجرای موازی و محل نهایی تصمیم روشن باشد.",
+      "line": 245
+    }
+  ],
+  "quiz": [
+    {
+      "q": "کدام جمله برای سند پژوهش وضع موجود مناسب‌تر است؟",
+      "options": [
+        "بهتر است محاسبه به سرور برود.",
+        "ماه خالی باید صفر باشد.",
+        "در نمونهٔ سه‌ماهه، پاسخ سرور فقط دو ماه دارای تراکنش را برمی‌گرداند."
+      ],
+      "correct": 2,
+      "feedback": [
+        "این یک پیشنهاد معماری است و به مقایسهٔ گزینه‌ها نیاز دارد.",
+        "این گزاره یک انتخاب رفتاری است و مدرکی برای وضع فعلی نمی‌دهد.",
+        "ادعای مشاهده‌پذیر را می‌توان با ورودی نمونه و پاسخ سرویس آزمود."
+      ],
+      "topic": 3
+    },
+    {
+      "q": "مرورگر فقط صفحهٔ اول تراکنش‌ها را دارد. پیش از محاسبهٔ جمع ماه چه باید کرد؟",
+      "options": [
+        "کامل بودن داده را تضمین کرد یا جمع معتبر سمت سرور گرفت.",
+        "مقدار صفحهٔ اول را در تعداد صفحات ضرب کرد.",
+        "به جای نمودار خطی از نمودار میله‌ای استفاده کرد."
+      ],
+      "correct": 0,
+      "feedback": [
+        "جمع همهٔ ماه به پوشش تمام ردیف‌های مشمول نیاز دارد.",
+        "صفحه‌ها لزوماً جمع برابری ندارند.",
+        "تغییر نمودار نقص داده را رفع نمی‌کند."
+      ],
+      "topic": 4
+    },
+    {
+      "q": "پس از انتخاب طرح ب، عامل مرتب بخشی از الف را اجرا می‌کند. کدام آزمایش مناسب‌تر است؟",
+      "options": [
+        "افزودن جزئیات بیشتر دربارهٔ الف",
+        "شروع نشست تازه با طرح ب، علت انتخاب و آزمون پذیرش",
+        "حذف آزمون‌های ناسازگار با الف"
+      ],
+      "correct": 1,
+      "feedback": [
+        "جزئیات بیشتر گزینهٔ کنارگذاشته‌شده می‌تواند ابهام را تشدید کند.",
+        "اثر اطلاعات متناقض را می‌توان با حفظ تصمیم و معیار موفقیت بررسی کرد.",
+        "این کار معیار را تغییر می‌دهد و انحراف را پنهان می‌کند."
+      ],
+      "topic": 7
+    }
+  ],
+  "speaking": {
+    "ask": "How would you decide where to aggregate transactions for a category trend chart?",
+    "model": "I would first confirm whether the browser receives every transaction in the selected period. Local aggregation is attractive for a small, complete upload because it avoids changing the service contract. If the response is paginated or several clients need identical totals, I would evaluate a server aggregate. I would test both designs with months that have equal overall spending but opposite category trends, then measure response time and memory use.",
+    "tip": "ابتدا شرط لازم برای درستی نتیجه را با whether بیان کنید. سپس با if نشان دهید تغییر یک فرض چگونه انتخاب معماری را عوض می‌کند."
+  },
+  "work": {
+    "task": "برای دادهٔ پنج‌ردیفی مبحث دوم، مشخصات و آزمون یک نمودار ماهانه بنویسید. CSV کامل در مرورگر موجود است، قرارداد سرور نباید عوض شود و ترتیب ردیف‌ها تضمین نشده است.",
+    "steps": [
+      "رفتار موجود و خواستهٔ تازه را جدا ثبت کنید. برای ماه بدون داده یک قاعدهٔ صریح انتخاب کنید.",
+      "محاسبه در سرور و مرورگر را از نظر دسترسی به داده و دامنهٔ تغییر مقایسه کنید و طرح منتخب را در پنج سطر بنویسید.",
+      "ماتریس ماه و دسته را با دست بسازید. ترتیب ردیف‌ها را وارونه کنید و آزمون را تکرار کنید."
+    ],
+    "check": "دو ماه و دو سری نام‌دار لازم است. وارونگی ورودی نباید مقادیر یا ترتیب زمانی خروجی را عوض کند. دادهٔ آزمایشی باید پیاده‌سازی مبتنی بر جمع کلی را رد کند.",
+    "solution": "دادهٔ کامل و محدودیت قرارداد، محاسبهٔ محلی را توجیه می‌کند. بر اساس جفت ماه و دسته گروه‌بندی کنید و کلیدهای زمانی را مرتب کنید. به ترتیب ژانویه و فوریه، غذا ۲۰ و ۷ و کتاب ۷ و ۲۰ می‌شود. کل ۲۷ در هر ماه برای تشخیص خطای جابه‌جایی دسته کافی نیست. دادهٔ ناقص را از ماه واقعاً خالی تفکیک کنید."
+  }
+}

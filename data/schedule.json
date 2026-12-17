@@ -1,0 +1,716 @@
+[
+  {
+    "week": 1,
+    "title": "The Internals of Coding Agents",
+    "readings": [
+      [
+        "Building a Coding Agent",
+        "https://youtube.com/watch?v=s7ZzkdvCMDY"
+      ],
+      [
+        "Lessons from Building Claude Code",
+        "https://x.com/trq212/status/2027463795355095314?s=20"
+      ],
+      [
+        "Dive into Claude Code",
+        "https://arxiv.org/pdf/2604.14228"
+      ]
+    ],
+    "sessions": [
+      {
+        "date": "Tue 9/22",
+        "title": "Course intro + build Claude Code in 200 lines",
+        "links": [
+          [
+            "Slides",
+            "https://docs.google.com/presentation/d/1uztIhjHAG6O_9QOD1N_3wdhwhABml1fANXEN2dGwdbg/edit?usp=drive_link"
+          ],
+          [
+            "Completed code",
+            "https://drive.google.com/file/d/1DxKa_autBOu9s8DvItodgUAwH_pBg7aR/view?usp=drive_link"
+          ]
+        ],
+        "id": "01a",
+        "count": 15,
+        "slides": [
+          "g37b974b8d4d_0_0",
+          "g37b974b8d4d_0_5",
+          "g37b974b8d4d_0_16",
+          "g379dc37a6fb_0_0",
+          "g37b974b8d4d_0_21",
+          "g3819bd9134a_0_0",
+          "g379dc37a6fb_0_8",
+          "g3fbab219d52_1_0",
+          "g3854390a961_0_29",
+          "g3fbab219d52_1_71",
+          "g3fbab219d52_1_62",
+          "g3fbab219d52_1_132",
+          "g3fbab219d52_1_197",
+          "g3fbab219d52_1_79",
+          "g3819bd9134a_0_7"
+        ]
+      },
+      {
+        "date": "Thu 9/24",
+        "title": "How state-of-the-art coding agents are designed: deep dive into the system prompts that define the agent",
+        "links": [
+          [
+            "Slides",
+            "https://docs.google.com/presentation/d/1RZu-p18Qybbgm8WVP2RH04ESc4Bn377B-T9j5-TBFdQ/edit?usp=drive_link"
+          ],
+          [
+            "Prompts",
+            "https://drive.google.com/drive/folders/1c6_atVW0RrqEBWsNIscG2KNwCiuPxWQG?usp=drive_link"
+          ],
+          [
+            "Transcript",
+            "https://themodernsoftware.dev/materials/9-24-26-transcript.txt"
+          ]
+        ],
+        "id": "01b",
+        "count": 17,
+        "slides": [
+          "g37b974b8d4d_0_0",
+          "g3fbf2df7388_1_9",
+          "g379dc37a6fb_0_0",
+          "g3fbab219d52_1_132",
+          "h354eebe5652979d3_0_0",
+          "g3fbf2df7388_1_1",
+          "g3819bd9134a_0_0",
+          "g3fbf2df7388_1_41",
+          "g3fbf2df7388_1_25",
+          "g3fbf2df7388_1_33",
+          "g3fbf2df7388_1_49",
+          "g3fbf2df7388_1_65",
+          "g3fbf2df7388_1_57",
+          "g3fbf2df7388_1_81",
+          "g3fbf2df7388_1_73",
+          "g3fbf2df7388_1_90",
+          "g3819bd9134a_0_7"
+        ],
+        "lines": 371
+      }
+    ],
+    "fa": "درون عامل کدنویسی",
+    "target": "رد یک تغییر را از درخواست تا مشاهدهٔ نتیجه دنبال کن."
+  },
+  {
+    "week": 2,
+    "title": "Advanced Context Engineering",
+    "readings": [
+      [
+        "The Context Tax: When to Compact",
+        "https://langwatch.ai/blog/context-tax-when-to-compact"
+      ],
+      [
+        "OpenSpec",
+        "https://openspec.dev"
+      ],
+      [
+        "Superpowers",
+        "https://github.com/obra/superpowers"
+      ],
+      [
+        "Enterprise MCP (Cloudflare)",
+        "https://blog.cloudflare.com/enterprise-mcp"
+      ]
+    ],
+    "sessions": [
+      {
+        "date": "Tue 9/29",
+        "title": "Advanced prompting + agentic dev frameworks (RePPIT, spec-driven development)",
+        "links": [
+          [
+            "Slides",
+            "https://docs.google.com/presentation/d/17brqoQQZHF3K82WgYaV6urAV3Q7iIwyGUBYRvSuY8QY/edit?usp=sharing"
+          ],
+          [
+            "Transcript",
+            "https://themodernsoftware.dev/materials/9-29-26-transcript.txt"
+          ]
+        ],
+        "id": "02a",
+        "count": 18,
+        "slides": [
+          "g37b974b8d4d_0_0",
+          "g3fbf2df7388_1_9",
+          "g379dc37a6fb_0_0",
+          "h8766fb37d0b6212_0_0",
+          "h8766fb37d0b6212_0_8",
+          "h8766fb37d0b6212_0_15",
+          "h8766fb37d0b6212_0_22",
+          "h8766fb37d0b6212_0_30",
+          "h8766fb37d0b6212_0_37",
+          "h8766fb37d0b6212_0_45",
+          "h8766fb37d0b6212_0_52",
+          "h8766fb37d0b6212_0_59",
+          "h8766fb37d0b6212_0_75",
+          "h8766fb37d0b6212_0_92",
+          "h8766fb37d0b6212_0_99",
+          "h8766fb37d0b6212_0_107",
+          "h8766fb37d0b6212_0_117",
+          "h8766fb37d0b6212_0_124"
+        ],
+        "lines": 287
+      },
+      {
+        "date": "Thu 10/1",
+        "title": "Full introduction to MCP and tool-calling (theory, setup, and advanced tool design)",
+        "links": [
+          [
+            "Slides",
+            "https://docs.google.com/presentation/d/1q2cB1a7P4XsR0UJqE0RmtZFeggNOLdPaSnOpbBVewHA/edit?usp=sharing"
+          ],
+          [
+            "Skills",
+            "https://drive.google.com/drive/folders/1aEHCXzZKkokuA4AYjD_2i6OrcM5iQosW?usp=drive_link"
+          ],
+          [
+            "Transcript",
+            "https://themodernsoftware.dev/materials/10-1-26-transcript.txt"
+          ]
+        ],
+        "id": "02b",
+        "count": 17,
+        "slides": [
+          "h38e38f890bfebbe6_1_0",
+          "h38e38f890bfebbe6_1_105",
+          "h38e38f890bfebbe6_1_53",
+          "g37c3ca004c0_0_0",
+          "g37c53c6a7a5_0_3",
+          "g37c3ca004c0_0_52",
+          "h38e38f890bfebbe6_1_112",
+          "h38e38f890bfebbe6_1_193",
+          "g37c3ca004c0_0_59",
+          "g37c3ca004c0_0_161",
+          "hcd0488dfac77934_0_0",
+          "g3f2217f216d_0_2",
+          "g3f2217f216d_1_0",
+          "g3ee36a8451e_0_0",
+          "g3bddf7c09f1_0_52",
+          "g3bddf7c09f1_0_60",
+          "g3ce0e21aea2_0_1"
+        ],
+        "lines": 225
+      }
+    ],
+    "fa": "مهندسی زمینه",
+    "target": "مشخص کن عامل چه داده و ابزاری را چه وقت لازم دارد."
+  },
+  {
+    "week": 3,
+    "title": "Agent Skills and CLI",
+    "readings": [
+      [
+        "pstack",
+        "https://github.com/cursor/plugins/tree/main/pstack"
+      ],
+      [
+        "Matt Pocock's Skills",
+        "https://github.com/mattpocock/skills"
+      ],
+      [
+        "browse.sh",
+        "https://browse.sh"
+      ]
+    ],
+    "sessions": [
+      {
+        "date": "Tue 10/6",
+        "title": "All about agent skills (including web skills)",
+        "links": [
+          [
+            "Slides",
+            "https://docs.google.com/presentation/d/15bPu5c-i8D8McTh6l7SpUPk2n9M_Y-CdDQLfyzL8RD8/edit?usp=sharing"
+          ]
+        ],
+        "id": "03a",
+        "count": 15,
+        "slides": [
+          "h38e38f890bfebbe6_1_0",
+          "h38e38f890bfebbe6_1_105",
+          "h38e38f890bfebbe6_1_53",
+          "g37c3ca004c0_0_0",
+          "h48aec0a86415878f_1_1",
+          "h48aec0a86415878f_1_9",
+          "h48aec0a86415878f_1_33",
+          "h48aec0a86415878f_1_40",
+          "h48aec0a86415878f_1_62",
+          "h48aec0a86415878f_1_47",
+          "h48aec0a86415878f_1_54",
+          "g37c53c6a7a5_0_3",
+          "h579b677a1dd5ab67_0_1",
+          "h48aec0a86415878f_1_17",
+          "h48aec0a86415878f_1_25"
+        ]
+      },
+      {
+        "date": "Thu 10/8",
+        "title": "Guest: Lee Robinson (Model Behavior @ SpaceX)",
+        "links": [
+          [
+            "Guest: Lee Robinson (Model Behavior @ SpaceX)",
+            "https://leerob.com"
+          ],
+          [
+            "Slides",
+            "https://drive.google.com/file/d/1b8WiBk_lcB3ue-jZMLijSUMLj6SDiF6Z/view?usp=drive_link"
+          ]
+        ],
+        "id": "03b",
+        "count": 46
+      }
+    ],
+    "fa": "مهارت‌ها و خط فرمان",
+    "target": "یک کار تکراری را به مهارتی با مرز کاربرد روشن تبدیل کن."
+  },
+  {
+    "week": 4,
+    "title": "Customizing Your Agent and Repository",
+    "readings": [
+      [
+        "I Still Prefer MCP Over Skills",
+        "https://david.coffee/i-still-prefer-mcp-over-skills"
+      ],
+      [
+        "AGENTS.md (Factory Docs)",
+        "https://docs.factory.com/harness/agents-md"
+      ],
+      [
+        "Steering Claude Code: Skills, Hooks, Rules, Subagents, and More",
+        "https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more"
+      ],
+      [
+        "Writing a Good CLAUDE.md",
+        "https://hlyr.dev/blog/writing-a-good-claude-md"
+      ]
+    ],
+    "sessions": [
+      {
+        "date": "Tue 10/13",
+        "title": "Customizing your agentic setup (CLAUDE.md, AGENTS.md, hooks)",
+        "links": [
+          [
+            "Slides",
+            "https://docs.google.com/presentation/d/152VaUifBKH4T6hxd6fCKKM9kJTSAuBmkF8zSYwuTYAo/edit?usp=sharing"
+          ]
+        ],
+        "id": "04a",
+        "count": 14,
+        "slides": [
+          "h38e38f890bfebbe6_1_0",
+          "h38e38f890bfebbe6_1_105",
+          "h48aec0a86415878f_1_17",
+          "h6715fc2d5e862835_0_135",
+          "h38e38f890bfebbe6_1_53",
+          "g37c3ca004c0_0_0",
+          "h6715fc2d5e862835_0_1",
+          "h6715fc2d5e862835_0_82",
+          "h6715fc2d5e862835_0_9",
+          "h6715fc2d5e862835_0_16",
+          "h6715fc2d5e862835_0_23",
+          "h6715fc2d5e862835_0_30",
+          "h28cead33f4258577_0_0",
+          "h48aec0a86415878f_1_25"
+        ]
+      },
+      {
+        "date": "Thu 10/15",
+        "title": "Guest: Boris Cherny (Creator of Claude Code @ Anthropic)",
+        "links": [
+          [
+            "Guest: Boris Cherny (Creator of Claude Code @ Anthropic)",
+            "https://borischerny.com"
+          ]
+        ],
+        "id": "04b"
+      }
+    ],
+    "fa": "تنظیم عامل برای یک مخزن",
+    "target": "قاعدهٔ محلی پروژه را از محدودیت اجرایی جدا کن."
+  },
+  {
+    "week": 5,
+    "title": "Agent-Ready Codebases",
+    "readings": [
+      [
+        "Making Codebases Agent Ready",
+        "https://www.youtube.com/watch?v=ShuJ_CN6zr4"
+      ],
+      [
+        "Making Ergonomic Repositories",
+        "https://x.com/trybasis/status/2056881705269580023"
+      ]
+    ],
+    "sessions": [
+      {
+        "date": "Tue 10/20",
+        "title": "Agent readiness in your repos (structure, docs, and checks that make repos agent-friendly)",
+        "links": [
+          [
+            "Slides",
+            "https://docs.google.com/presentation/d/1yCxocmUrGIN7IrC42WB6NW08PtYYFLe1ombDj3Ay6_8/edit?usp=drive_link"
+          ]
+        ],
+        "id": "05a",
+        "count": 15,
+        "slides": [
+          "h4172596258555915_0_0",
+          "h4172596258555915_0_53",
+          "h4172596258555915_0_106",
+          "g3bacb5504e2_0_0",
+          "g3bacb5504e2_0_114",
+          "g3bacb5504e2_0_134",
+          "g3bacb5504e2_0_142",
+          "g3bacb5504e2_0_150",
+          "g3bacb5504e2_0_122",
+          "g3c67fccd50e_0_0",
+          "h4172596258555915_0_249",
+          "h4172596258555915_0_172",
+          "h4172596258555915_0_180",
+          "h4172596258555915_0_188",
+          "h4172596258555915_0_196"
+        ]
+      },
+      {
+        "date": "Thu 10/22",
+        "title": "Guest: Eno Reyes (CTO @ Factory)",
+        "links": [
+          [
+            "Guest: Eno Reyes (CTO @ Factory)",
+            "https://www.linkedin.com/in/enoreyes"
+          ],
+          [
+            "Slides",
+            "https://drive.google.com/file/d/1Nbi1QEdiLXFBFAu1lRKkTkd85QRGpWOx/view?usp=drive_link"
+          ]
+        ],
+        "id": "05b",
+        "count": 30
+      }
+    ],
+    "fa": "آمادگی مخزن برای کار با عامل",
+    "target": "ببین یک همکار تازه چطور می‌تواند صحت تغییرش را ثابت کند."
+  },
+  {
+    "week": 6,
+    "title": "Agentic Code Review",
+    "readings": [
+      [
+        "Layered Code Review and Risk-Based Human Oversight",
+        "https://x.com/addyosmani/status/2114604912520921136"
+      ],
+      [
+        "Coordinating Specialist Review Agents at Scale",
+        "https://blog.cloudflare.com/ai-code-review"
+      ],
+      [
+        "Beyond the Diff: Context, Testing, and Model Selection",
+        "https://greptile.com/blog/how-to-build-a-code-review-agent"
+      ]
+    ],
+    "sessions": [
+      {
+        "date": "Tue 10/27",
+        "title": "Agentic code review: best practices and architectures",
+        "links": [
+          [
+            "Slides",
+            "https://docs.google.com/presentation/d/1u8WYtFj0O9yc4H4JX9D4URYKhDzvrAGKLzn38DXSrak/edit?usp=drive_link"
+          ]
+        ],
+        "id": "06a",
+        "count": 16,
+        "slides": [
+          "g37b974b8d4d_0_0",
+          "h7f0a9f009a4607fd_0_0",
+          "g379fd9a61ab_0_0",
+          "g39f9e7bf0cc_0_56",
+          "g38439ee0243_0_1",
+          "g38439ee0243_0_18",
+          "h7f0a9f009a4607fd_0_54",
+          "h7f0a9f009a4607fd_0_145",
+          "h2f81cb6bb4e53723_1_9",
+          "h7f0a9f009a4607fd_0_62",
+          "h2f81cb6bb4e53723_1_57",
+          "h7f0a9f009a4607fd_0_83",
+          "h2f81cb6bb4e53723_1_34",
+          "h2f81cb6bb4e53723_1_42",
+          "h2f81cb6bb4e53723_1_50",
+          "g38439ee0243_0_111"
+        ]
+      },
+      {
+        "date": "Thu 10/29",
+        "title": "Guest: Silas Alberti (Chief Research Officer @ Cognition)",
+        "links": [
+          [
+            "Guest: Silas Alberti (Chief Research Officer @ Cognition)",
+            "https://sil.as"
+          ]
+        ],
+        "id": "06b"
+      }
+    ],
+    "fa": "بازبینی کد با عامل‌ها",
+    "target": "برای هر هشدار شاهد بخواه و زمان بازبین را به خطر واقعی اختصاص بده."
+  },
+  {
+    "week": 7,
+    "title": "Security",
+    "readings": [],
+    "sessions": [
+      {
+        "date": "Tue 11/3",
+        "title": "No class - University holiday",
+        "links": [],
+        "id": "07a"
+      },
+      {
+        "date": "Thu 11/5",
+        "title": "Guest: Isaac Evans (CEO @ Semgrep)",
+        "links": [
+          [
+            "Guest: Isaac Evans (CEO @ Semgrep)",
+            "https://www.linkedin.com/in/isaacevans"
+          ]
+        ],
+        "id": "07b"
+      }
+    ],
+    "fa": "امنیت و مرز اعتماد",
+    "target": "اختیار خواندن داده را از اجازهٔ انجام عمل حساس جدا کن."
+  },
+  {
+    "week": 8,
+    "title": "Background Agents",
+    "readings": [
+      [
+        "Spotify: From Migration Scripts to Agent Fleets",
+        "https://engineering.atspotify.com/2025/11/spotifys-background-coding-agent-part-1"
+      ],
+      [
+        "Stripe: From Slack Message to Review-Ready PR",
+        "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents"
+      ],
+      [
+        "Ramp: Giving Agents the Tools to Prove Their Work",
+        "https://builders.ramp.com/post/why-we-built-our-background-agent"
+      ],
+      [
+        "LangChain: Inside an Open-Source Software Factory",
+        "https://github.com/langchain-ai/open-swe"
+      ]
+    ],
+    "sessions": [
+      {
+        "date": "Tue 11/10",
+        "title": "Background agents: launching tasks asynchronously",
+        "links": [
+          [
+            "Slides",
+            "https://docs.google.com/presentation/d/1R8Pr3RNAFQiw8mHKbXopOhxi_h9zuEeUKrJkxCZ5Fio/edit?usp=sharing"
+          ]
+        ],
+        "id": "08a",
+        "count": 16,
+        "slides": [
+          "g37b974b8d4d_0_0",
+          "h7f0a9f009a4607fd_0_0",
+          "g379fd9a61ab_0_0",
+          "g39f9e7bf0cc_0_56",
+          "h3aac8ac020b85f81_0_0",
+          "h5bfafc6bcb277c25_0_12",
+          "h5bfafc6bcb277c25_0_20",
+          "h3aac8ac020b85f81_0_102",
+          "h5bfafc6bcb277c25_0_0",
+          "h3aac8ac020b85f81_0_8",
+          "h3aac8ac020b85f81_0_22",
+          "h3aac8ac020b85f81_0_15",
+          "h3aac8ac020b85f81_0_30",
+          "h3aac8ac020b85f81_0_39",
+          "h3aac8ac020b85f81_0_48",
+          "g38439ee0243_0_111"
+        ]
+      },
+      {
+        "date": "Thu 11/12",
+        "title": "Guest: Rajesh Bhatia (Senior Director @ Cloudflare)",
+        "links": [
+          [
+            "Guest: Rajesh Bhatia (Senior Director @ Cloudflare)",
+            "https://www.linkedin.com/in/rajeshbh"
+          ],
+          [
+            "Slides",
+            "https://off-the-laptop.rajesh.workers.dev"
+          ]
+        ],
+        "id": "08b",
+        "count": 29
+      }
+    ],
+    "fa": "عامل‌های پس‌زمینه",
+    "target": "راه اجرای مستقل، پیگیری و توقف کارهای هم‌زمان را طراحی کن."
+  },
+  {
+    "week": 9,
+    "title": "The Software Factory",
+    "readings": [
+      [
+        "From Issue to Pull Request: A Warp Factory Example",
+        "https://github.com/warpdotdev/warp-factory-examples/tree/main/examples/sdlc-issue-to-pr"
+      ],
+      [
+        "The Software Factory",
+        "https://software-factory.dev"
+      ],
+      [
+        "OpenInspect",
+        "https://openinspect.dev"
+      ],
+      [
+        "WarpBench: Evaluating Coding Agents",
+        "https://warp.dev/factories/benchmarks/warpbench"
+      ]
+    ],
+    "sessions": [
+      {
+        "date": "Tue 11/17",
+        "title": "The Software Factory and self-improving software systems",
+        "links": [
+          [
+            "Slides",
+            "https://docs.google.com/presentation/d/1hxlLspHQ2WOs2tZmCN3gdDi7dfbbRorxzPr65HyyE6Y/edit?usp=sharing"
+          ]
+        ],
+        "id": "09a",
+        "count": 17,
+        "slides": [
+          "g37b974b8d4d_0_0",
+          "h7f0a9f009a4607fd_0_0",
+          "g379fd9a61ab_0_0",
+          "h2688b3df2ca2847d_0_191",
+          "h2688b3df2ca2847d_0_138",
+          "ns_rdy",
+          "h2688b3df2ca2847d_0_85",
+          "ns_anat",
+          "h2688b3df2ca2847d_0_25",
+          "h3aac8ac020b85f81_0_0",
+          "h2688b3df2ca2847d_0_200",
+          "ns_judge",
+          "ns_bench",
+          "ns_metr",
+          "h33503ae862c8547f_0_8",
+          "ns_roll",
+          "g38439ee0243_0_111"
+        ]
+      },
+      {
+        "date": "Thu 11/19",
+        "title": "Guest: Michele Catasta (President @ Replit)",
+        "links": [
+          [
+            "Guest: Michele Catasta (President @ Replit)",
+            "https://www.linkedin.com/in/michelecatasta"
+          ]
+        ],
+        "id": "09b"
+      }
+    ],
+    "fa": "کارخانهٔ نرم‌افزار",
+    "target": "یک نیاز محصول را تا ارزیابی، تحویل و اصلاح دوباره دنبال کن."
+  },
+  {
+    "week": 10,
+    "title": "The AI-Native Team + The Future",
+    "readings": [
+      [
+        "SlopCodeBench: Measuring Code Quality Over Time",
+        "https://scbench.ai"
+      ],
+      [
+        "Does AI Spending Translate to Faster Shipping?",
+        "https://substack.com/home/post/p-221357696"
+      ],
+      [
+        "Steps of AI Adoption",
+        "https://claude.ai/artifact/QhDZmzvWmorjQD65d1Emxa"
+      ],
+      [
+        "Uber Engineering: Managing AI Coding Costs",
+        "https://x.com/ubereng/status/2093444169037762840?s=43"
+      ]
+    ],
+    "sessions": [
+      {
+        "date": "Tue 12/1",
+        "title": "Building the AI-native team (MCP portals, LLM gateways, org patterns, cost optimization, and model routing)",
+        "links": [
+          [
+            "Slides",
+            "https://docs.google.com/presentation/d/1_IFHgkackR6CIrV-emKKN65FD-1GJxvT0fmifVgSf-8/edit?usp=drive_link"
+          ]
+        ],
+        "id": "10a",
+        "count": 20,
+        "slides": [
+          "g37b974b8d4d_0_0",
+          "h7f0a9f009a4607fd_0_0",
+          "g379fd9a61ab_0_0",
+          "h2688b3df2ca2847d_0_191",
+          "h57c66c37e01d91f4_0_0",
+          "h57c66c37e01d91f4_0_8",
+          "h57c66c37e01d91f4_0_16",
+          "h57c66c37e01d91f4_0_44",
+          "h57c66c37e01d91f4_0_52",
+          "h57c66c37e01d91f4_0_78",
+          "h57c66c37e01d91f4_0_131",
+          "h57c66c37e01d91f4_0_139",
+          "h57c66c37e01d91f4_0_192",
+          "h57c66c37e01d91f4_0_200",
+          "h57c66c37e01d91f4_0_208",
+          "h57c66c37e01d91f4_0_216",
+          "h57c66c37e01d91f4_0_224",
+          "h57c66c37e01d91f4_0_231",
+          "h57c66c37e01d91f4_0_239",
+          "g38439ee0243_0_111"
+        ]
+      },
+      {
+        "date": "Thu 12/3",
+        "title": "Software taste and what's left for humans",
+        "links": [
+          [
+            "Slides",
+            "https://docs.google.com/presentation/d/1aNInh2nx8cvw5hy3qW6Nt3RfKoiw2oIMXml9min_H5I/edit?usp=sharing"
+          ]
+        ],
+        "id": "10b",
+        "count": 18,
+        "slides": [
+          "g37b974b8d4d_0_0",
+          "h7f0a9f009a4607fd_0_0",
+          "g379fd9a61ab_0_0",
+          "h2688b3df2ca2847d_0_191",
+          "h68110884bdb8f1d9_0_8",
+          "h41a1764da2c098d5_0_38",
+          "h68110884bdb8f1d9_5_26",
+          "h68110884bdb8f1d9_5_9",
+          "h41a1764da2c098d5_0_46",
+          "h41a1764da2c098d5_0_54",
+          "h41a1764da2c098d5_0_62",
+          "h57c66c37e01d91f4_0_0",
+          "h41a1764da2c098d5_0_0",
+          "h41a1764da2c098d5_0_25",
+          "h41a1764da2c098d5_0_17",
+          "h68110884bdb8f1d9_5_0",
+          "h68110884bdb8f1d9_5_17",
+          "g38439ee0243_0_111"
+        ]
+      }
+    ],
+    "fa": "تیم، هزینه و قضاوت مهندسی",
+    "target": "برای کیفیت، هزینه و تجربهٔ کاربر هم‌زمان تصمیم بگیر."
+  }
+]
